@@ -1,7 +1,8 @@
 {
   "name": "trip-planner",
   "homepage": "https://weichenmin.github.io/trip-planner",
-  "private": true,
+  "deploy": "gh-pages -d build",
+  "private": "true",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
